@@ -1,0 +1,607 @@
+ *{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+  text-decoration: none;
+  list-style: none;
+ }
+ .header
+ {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 35px 12%px;
+  padding-bottom: 25px;
+  background: #4f3f26fd;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 100;
+ }
+.logo{
+  font-size: 25px;
+  color: white;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+.logo:hover{
+  COLOR: red;
+  text-shadow: 0 0 25px red,
+               0 0 50px red;
+  transform: scale(1.1);
+}
+span{
+  color: red;
+}
+.navbar a{
+  font-size: 18px;
+  color: white;
+  font-weight: 500;
+  margin:0 40px;
+  border-bottom: 3px solid transparent;
+  transition: 0.3s ease;
+}
+.navbar a:hover,
+.navbar a.active{
+  border-bottom: 3px solid red;
+  color: red;
+  text-shadow: 0 0 25px red,
+               0 0 50px red;
+  transform: scale(1.1);
+}
+.contact{
+  padding: 10px 25px;
+  background: white;
+  color: black;
+  border: 2px solid transparent;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+.contact:hover{
+  background-color: red;
+  box-shadow: 0 0 25px red;
+  color: white;
+}
+.home{
+width: 100%;
+min-height: 100vh;
+background-color: rgb(241, 241, 241);
+display: flex;
+align-items: center;
+padding: 30px 12% 0;
+}
+.home-content{
+  max-width: 800px
+}
+.home-content{
+  font-size: 42px;
+}
+.home-content h3
+{
+  font-size: 42px;
+
+}
+.home-content h1{
+  font-size: 62px;
+  line-height: 1.2;
+}
+.home-content p{
+  font-size: 18px;
+  margin: 25px 0 30px;
+}
+.btn-box{
+  width: 345px;
+  display: flex;
+  gap: 2cm;
+}
+.btn-1{
+  padding: 10px 28px;
+  background-color: black;
+  color: white;
+  border: 2px solid tranparent;
+  border-radius: 8px;
+  font-size: 18px;
+  letter-spacing: 1px;
+  font-weight: 600;
+  transition: 0.3s ease;
+  cursor: pointer;
+  white-space: nowrap;
+
+}
+.btn-1:hover{
+  background-color: white;
+  color: black;
+  border: 2px solid black;
+}
+.btn-2{
+  padding: 15px 28px;
+  background-color: red;
+  color: white;
+  border: 2px solid black;
+  border-radius: 8px;
+  font-size: 18px;
+  letter-spacing: 1px;
+  font-weight: 600;
+  transition: 0.3s ease;
+  cursor: pointer;
+}
+.btn-2:hover{
+  background-color: white;
+  color: red;
+}
+.img-box img{
+  border-radius: 50%;
+  width: 500px;
+
+}
+.about{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 12% 8%;
+  gap: 10cm;
+  background: black;
+}
+.about-img img{
+  position: relavite;
+  width: 550;
+  box-shadow: 0 0 25px red,
+              0 0 50px red;
+  border-radius: 50%            
+}
+.about-content h2{
+  text-align: left;
+  color: white;
+  font-size: 42px;
+}
+.about-content h3{
+  font-size: 62px;
+  color: white;
+}
+.about-content p{
+  color: white;
+  font-size: 20px;
+  margin: 2cm 0 3cm;
+}
+::-webkit-scrollbar{
+  width: 15px;
+}
+::-webkit-scrollbar-thumb{
+  background-color: red;
+}
+::-webkit-scrollbar-track{
+  background-color: black;
+  width: 50px;
+}
+.contact-form h2{
+  text-align: center;
+  margin-top: 3em;
+  margin-bottom:  3em;
+  font-size: 30px;
+}
+.contact-form form{
+  max-width: 50em;
+  margin: 1rem auto;
+  text-align: center;
+  margin-bottom: 3em;
+}
+.contact-form form .imput-box{
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+.contact-form form .input-box input,
+.contact-form form textarea{
+  width: 100%;
+  padding: 1.5em;
+  font-size: 18px;
+  color: black;
+  background-color: white;
+  border-radius: .8rem;
+  margin: 1rem 0;
+  resize: none;
+}
+.footer{
+  position: relative;
+  bottom: 0;
+  width: 100%;
+  padding: 40px 0;
+  background-color: black;
+}
+.footer .social{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+}
+
+.footer .social a{
+  font-size: 24px;
+  color: white;
+  border: 2px solid red;
+  width: 40px;
+  height: 40px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+  box-shadow: inset 0 0 10px red;
+  transition: 0.3s ease;
+}
+
+.footer .social a:hover{
+  transform: scale(1.2)translateY(-10px);
+  color: red;
+  border: 2px sollid red;
+}
+.footer ul{
+  margin-top: 0;
+  padding: 0;
+  font-size: 18px;
+  line-height: 2.5;
+  margin-bottom:0;
+  text-align: center;
+}
+.footer ul li a{
+  color: white;
+  border-bottom: 3px solid transparent;
+  transition: 0.3s ease;
+}
+.footer ul li a:hover{
+  border-bottom: 3px solid red;
+}
+.footer ul li{
+  display: inline-block;
+  padding: 0 15px;
+}
+.footer .copyright{
+  margin-top: 15px;
+  text-align: center;
+  font-size: 12px;
+  color: white;
+}
+.education{
+  margin-top: 100px;
+  text-align: center;
+  margin-bottom: 100px;
+  padding: 0% 30%;
+}
+.education h2{
+  text-align: center;
+  font-size: 36px;
+  margin-bottom: 50px;
+}
+.education-item h2{
+  font-size: 12px;
+  margin-bottom: 0px;
+}
+.education-item {
+background-color: rgb(15, 53, 53);
+color: white;
+padding: 8% 5%;
+margin-bottom: 30px;
+cursor: pointer;
+}
+.education-item:hover {
+  box-shadow: 0 0 25px red,
+  0 0 50px red;
+}
+.edu-disc{
+  display: none;
+  padding: 30px;
+  background-color: white;
+  color: black;
+  margin-top: 20px;
+}
+.edu-disc p{
+  color: red;
+  font-size: 20px;
+}
+.edu-disc ul{
+  text-align: left;
+}
+/* Container padding to clear the fixed header */
+.experience {
+  background: black;
+  color: white;
+  padding: 100px 12% 80px; /* Top padding 100px to clear fixed header */
+  min-height: 100vh;
+}
+
+.heading {
+  text-align: center;
+  font-size: 52px;
+  margin-bottom: 3rem;
+  color: white;
+}
+
+/* --- Experience Page Styling --- */
+
+.experience-page {
+  background-color: white; /* Matches your About section */
+  min-height: 80vh;
+  padding: 100px 6% 100px; /* Pushes content below the fixed header */
+  color: black;
+}
+
+.main-title {
+  text-align: center;
+  font-size: 52px;
+  margin-bottom: 20px;
+}
+
+.main-title span {
+  color: red;
+}
+
+/* Skills Bar */
+.skills-bar {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-bottom: 60px;
+}
+
+.skill-badge {
+  padding: 8px 20px;
+  border: 2px solid red;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: 0.3s ease;
+  background-color: red;
+  color: white;
+}
+
+.skill-badge:hover {
+  background: red;
+  box-shadow: 0 0 20px red;
+}
+
+/* Experience Grid & Items */
+.experience-grid {
+  display: grid;
+  /* Forces 4 equal columns on desktop */
+  grid-template-columns: repeat(4, 1fr); 
+  gap: 20px; /* Reduced gap slightly to fit 4 cards better */
+  width: 100%;
+  align-items: stretch;
+}
+
+.experience-card {
+  background-color: rgb(15, 53, 53);
+  padding: 20px; /* Reduced padding for 4-column fit */
+  border-radius: 15px;
+  border: 2px solid transparent;
+  transition: 0.4s ease;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+/* Hover effect matching your education item */
+.experience-card:hover {
+  transform: translateY(-10px);
+  border-color: red;
+  box-shadow: 0 0 25px red, 
+              0 0 50px red;
+}
+
+.exp-info h3 {
+  color: red;
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+}
+
+.exp-info h1 {
+  font-size: 28px;
+  margin-bottom: 15px;
+  color: white;
+}
+
+.exp-info p {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #efefef;
+}
+
+.uni-label {
+  display: block;
+  margin-top: 20px;
+  font-size: 13px;
+  color: #aaa;
+  font-style: italic;
+}
+.experience-grid1 {
+  display: grid;
+  /* Forces 3 equal columns on desktop */
+  grid-template-columns: repeat(3, 1fr); 
+  gap: 20px; /* Reduced gap slightly to fit 4 cards better */
+  width: 100%;
+  align-items: stretch;
+}
+/* --- Services Page Styling --- */
+
+.services-page {
+  background-color: black;
+  min-height: 100vh;
+  padding: 150px 8% 100px;
+  color: white;
+  text-align: center;
+}
+
+/* The learning phase message box */
+.learning-banner {
+  max-width: 800px;
+  margin: 0 auto 60px;
+  padding: 30px;
+  background: rgba(255, 0, 0, 0.387); /* Very subtle red tint */
+  border-left: 5px solid red;
+  border-radius: 8px;
+}
+
+.learning-banner p {
+  font-size: 18px;
+  line-height: 1.6;
+  color: #ddd;
+}
+
+.learning-banner strong {
+  color: red;
+}
+
+/* 4-column grid - matching Experience page */
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.service-card {
+  background-color: rgb(15, 53, 53);
+  padding: 40px 20px;
+  border-radius: 15px;
+  border: 2px solid transparent;
+  transition: 0.4s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.service-card i {
+  font-size: 50px;
+  color: red;
+  margin-bottom: 20px;
+}
+
+.service-card h3 {
+  font-size: 18px;
+  margin-bottom: 12px;
+}
+
+.service-card p {
+  font-size: 14px;
+  color: #bbb;
+  line-height: 1.5;
+}
+
+.service-card:hover {
+  border-color: red;
+  box-shadow: 0 0 25px red, 0 0 50px red;
+  transform: translateY(-10px);
+}
+/* --- Media Queries for Mobile (Max-width: 768px) --- */
+@media (max-width: 768px) {
+  
+  /* 1. Header & Navigation */
+  .header {
+    padding: 20px 5%;
+    flex-direction: column; /* Stacks logo and nav */
+    gap: 15px;
+    position: relative; /* Fixed can be tricky on mobile, relative is safer */
+  }
+  
+  .navbar {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+  }
+  
+  .navbar a {
+    margin: 0 10px;
+    font-size: 14px;
+  }
+
+  .contact {
+    display: none; /* Usually hidden on mobile to save space, or make it smaller */
+  }
+
+  /* 2. Home Section */
+  .home {
+    padding: 100px 5% 50px;
+    flex-direction: column-reverse; /* Text on top, image below */
+    text-align: center;
+  }
+
+  .home-content h1 {
+    font-size: 35px; /* Shrinking the huge 62px font */
+  }
+
+  .home-content h3 {
+    font-size: 24px;
+  }
+
+  .img-box img {
+    width: 100%; /* Shrink profile image */
+    margin-bottom: 30px;
+  }
+
+  .btn-box {
+    width: 100%;
+    justify-content: center;
+    gap: 15px;
+  }
+
+  /* 3. Grids (Experience & Services) */
+  .experience-grid, 
+  .experience-grid1, 
+  .services-grid {
+    grid-template-columns: 1fr; /* Force everything into 1 single column */
+    gap: 20px;
+  }
+
+  .experience-page,
+  .services-page,
+  .education {
+    padding: 80px 5% 50px;
+  }
+
+  .main-title, .heading {
+    font-size: 32px; /* Smaller section titles */
+  }
+
+  /* 4. About Section */
+  .about {
+    flex-direction: column;
+    gap: 2rem;
+    padding: 50px 5%;
+    text-align: center;
+  }
+
+  .about-img img {
+    width: 130%;
+    max-width: 300px;
+  } 
+
+  .about-content h3 {
+    font-size: 32px;
+  }
+
+  /* 5. Footer */
+  .footer ul li {
+    display: block; /* Stack footer links */
+    margin-bottom: 10px;
+  }
+}
+
+/* Extra small devices (Phones under 480px) */
+@media (max-width: 480px) {
+  .home-content h1 {
+    font-size: 28px;
+  }
+  
+  .navbar a {
+    font-size: 12px;
+    margin: 0 5px;
+  }
+}
